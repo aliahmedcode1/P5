@@ -1,0 +1,401 @@
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .hero {
+            background-image: url('img/header-bg.jpg.webp');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+        }
+        .booking-form {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 1rem;
+        }
+        .form-control, .form-select {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 0.5rem;
+        }
+        .form-control:focus, .form-select:focus {
+            background-color: rgba(255, 255, 255, 0.15);
+            color: #fff;
+            border-color: #fcd34d; 
+            box-shadow: 0 0 0 0.25rem rgba(252, 211, 77, 0.25);
+        }
+        .text-shadow-outline {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+        .btn{
+            background-color: #fab700;
+            color: #fff;
+            border: none;
+            transition: background-color 0.3s ease;
+        }
+        .btn:hover {
+            background-color: transparent;
+            color: #fff;
+        }
+
+        .service-card {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            padding: 2rem;
+            height: 100%;
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.1);
+        }
+        .icon-box {
+            font-size: 2.5rem;
+            color: #333;
+            margin-bottom: 1rem;
+        }
+        .card-title {
+            font-weight: 600;
+            font-size: 1.25rem;
+            color: #333;
+        }
+        .card-text {
+            color: #6c757d;
+        }
+
+         .section {
+            padding: 5rem 0;
+                 color: #333;
+        }
+        .btn-yellow {
+            background-color: #fcd34d;
+            color: #333;
+            border: none;
+            font-weight: 600;
+            padding: 0.75rem 2.5rem;
+            border-radius: 0.25rem;
+            transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+        }
+        .btn-yellow:hover {
+            background-color: transparent;
+            color: #fcd34d;
+            border: 2px solid #fcd34d;
+        }
+        .img-fluid.rounded-3 {
+            border-radius: 0.5rem;
+        }
+
+          .section-header {
+            padding: 4rem 0 2rem;
+            text-align: center;
+        }
+        .price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #fcd34d;
+        }
+        .price-text {
+            font-size: 1.25rem;
+            font-weight: 400;
+            color: #333;
+        }
+        .car-details {
+            list-style: none;
+            padding: 0;
+            margin: 1.5rem 0;
+            line-height: 1.8;
+            color: #555;
+        }
+        .car-details li {
+            font-weight: 500;
+        }
+        .btn-dark-hover-light {
+            background-color: #333;
+            color: #fff;
+            border-radius: 0.25rem;
+            padding: 0.75rem 2rem;
+            font-weight: 600;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            border: 2px solid #333;
+        }
+        .btn-dark-hover-light:hover {
+            background-color: #f8f9fa;
+            color: #333;
+            border-color: #333;
+        }
+        .slider-dots .dot {
+            width: 10px;
+            height: 10px;
+            background-color: #e0e0e0;
+            border-radius: 50%;
+            margin: 0 4px;
+            cursor: pointer;
+        }
+        .slider-dots .dot.active {
+            background-color: #fcd34d;
+        }
+
+         .stats-section {
+            background-color: #fcd34d;
+            padding: 5rem 0;
+        }
+        .stat-item {
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #333;
+        }
+        .stat-text {
+            font-size: 1rem;
+            font-weight: 500;
+            color: #333;
+        }
+
+                .section-header {
+            padding: 4rem 0 2rem;
+            text-align: center;
+        }
+        .feature-card {
+            background-color: #fff;
+            border-radius: 1rem;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .rating-stars {
+            color: #fcd34d;
+        }
+
+         .support-section {
+            background-image: url('img/callaction-bg.jpg.webp');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            padding: 8rem 0;
+            overflow: hidden;
+        }
+        .support-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(5px);
+        }
+        .support-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            color: #fff;
+        }
+        .btn-yellow {
+            background-color: #fcd34d;
+            color: #333;
+            font-weight: 600;
+            border: none;
+            padding: 0.75rem 2rem;
+            border-radius: 0.25rem;
+            transition: background-color 0.3s ease;
+        }
+        .btn-yellow:hover {
+            background-color: #fbbf24;
+            color: #333;
+        }
+
+                .section-header {
+            padding: 4rem 0 2rem;
+            text-align: center;
+        }
+        .blog-card {
+            background-color: #fff;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .blog-card .card-img-top {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .blog-card:hover .card-img-top {
+            transform: scale(1.1);
+        }
+        .blog-card .card-body h5 {
+            transition: color 0.3s ease;
+        }
+        .blog-card:hover .card-body h5 {
+            color: #fcd34d; /* Yellow color */
+        }
+        .blog-meta-icons .icon {
+            color: #6c757d;
+            margin-right: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+                .footer-section {
+            background-color: #1a202c; 
+            color: #fff;
+            padding: 4rem 0 2rem;
+        }
+        .footer-links a {
+            color: #888;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        .footer-links a:hover {
+            color: #fff;
+        }
+        .social-icons a {
+            color: #fff;
+            margin-right: 1rem;
+            font-size: 1.25rem;
+            transition: color 0.3s ease;
+        }
+        .social-icons a:hover {
+            color: #fcd34d; 
+        }
+        .newsletter-input {
+            background-color: #2d3748;
+            border: none;
+            color: #fff;
+        }
+        .newsletter-input:focus {
+            background-color: #2d3748;
+            color: #fff;
+            box-shadow: none;
+        }
+        .newsletter-btn {
+            background-color: #fcd34d;
+            color: #1a202c;
+            border: none;
+            border-top-left-radius: 0;
+            border-bottom-left-radius: 0;
+        }
+        .newsletter-btn:hover {
+            background-color: #fbbf24;
+            color: #1a202c;
+        }
+
+      
+@media (max-width: 1200px) {
+    .hero {
+        min-height: 80vh;
+    }
+    .service-card {
+        padding: 1.5rem;
+    }
+}
+
+
+@media (max-width: 992px) {
+    .hero {
+        text-align: center;
+        padding: 4rem 1rem;
+    }
+    .booking-form {
+        width: 90%;
+        margin: 0 auto;
+    }
+    .service-card {
+        margin-bottom: 2rem;
+    }
+    .feature-card {
+        margin-bottom: 2rem;
+    }
+    .blog-card .card-img-top {
+        height: 180px;
+    }
+    .stat-number {
+        font-size: 2.5rem;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 70vh;
+        padding: 3rem 1rem;
+    }
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .btn, .btn-yellow {
+        padding: 0.6rem 1.5rem;
+        font-size: 0.9rem;
+    }
+    .section {
+        padding: 3rem 0;
+    }
+    .price {
+        font-size: 2rem;
+    }
+    .car-details {
+        font-size: 0.9rem;
+    }
+    .support-section {
+        padding: 5rem 1rem;
+    }
+    .newsletter-input {
+        width: 70%;
+    }
+}
+
+
+@media (max-width: 576px) {
+    .hero {
+        min-height: 60vh;
+    }
+    .hero h1 {
+        font-size: 1.75rem;
+    }
+    .hero p {
+        font-size: 0.9rem;
+    }
+    .service-card, .feature-card, .blog-card {
+        padding: 1rem;
+    }
+    .blog-card .card-img-top {
+        height: 150px;
+    }
+    .stat-number {
+        font-size: 2rem;
+    }
+    .stat-text {
+        font-size: 0.9rem;
+    }
+    .footer-section {
+        text-align: center;
+    }
+    .social-icons a {
+        margin-right: 0.5rem;
+    }
+}
